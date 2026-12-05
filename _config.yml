@@ -9,7 +9,7 @@ last_name: Ismayilzada
 url: https://Javad-cs.github.io  # your live address
 baseurl:                         # leave EMPTY for a username.github.io site
 description: >                   # one-line tagline for search engines
-  Undergraduate researcher at KAIST working on NLP, multimodal models, and cultural bias.
+  Undergraduate researcher at KAIST, double majoring in Computer Science and Mathematics, interested in AI alignment and interpretability.
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🍀 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -334,8 +334,8 @@ jekyll-archives:
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Ismayilzada]
+  first_name: [Javad, J.]
 
   style: apa
   locale: en

@@ -225,7 +225,7 @@ nav_order: 5
     <button class="lang-photo" type="button"
             aria-label="Food festival" aria-pressed="false">
       <img src="{{ '/assets/img/languages/food_fest.jpg' | relative_url }}" alt="Food festival" draggable="false">
-      <span class="lang-photo-caption">Representing Azerbaijan at KAIST&#x27;s food festival. Atlama, bozbash, dolma, qurab and plov.</span>
+      <span class="lang-photo-caption">Representing Azerbaijan at KAIST&#x27;s food festival. Atlama, bozbash, dolma, qutab and plov.</span>
     </button>
 
     <button class="lang-photo" type="button"

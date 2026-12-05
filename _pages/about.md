@@ -15,7 +15,7 @@ social: false # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: 6 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
@@ -23,10 +23,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a fourth year undergraduate at KAIST, double majoring in Computer Science and Mathematics. Currently, I am Undergraduate Researcher at <a href="https://nlpcl.kaist.ac.kr/home/" style="color: inherit;">NLP*CL Lab</a> advised by Professor [Jong C. Park](https://nlpcl.kaist.ac.kr/prof/) where I work on evaluating and improving the reliability of multimodal language models. My research interests center around multimodal and generative AI, including but not limited to alignment and interpretability.
+I am a final-year undergraduate at KAIST, double majoring in Computer Science and Mathematics. Currently, I am an Undergraduate Researcher at <a href="https://nlpcl.kaist.ac.kr/home/" style="color: inherit;">NLP*CL Lab</a> advised by Professor [Jong C. Park](https://nlpcl.kaist.ac.kr/prof/), where I work on understanding deception in language models. Earlier, I explored what a model's choice can tell us about the model when there is no single correct answer, resulting in a paper accepted to Findings of EACL 2027. My research interests lie in alignment and interpretability, particularly in understanding when and why model behaviour can be misleading.
 
-Previously, I worked as Undergraduate Research Intern at <a href="https://uilab.kr/" style="color: inherit;">U&I Lab</a> adviced by Professsor [Alice Oh](https://aliceoh9.github.io/), focusing on benchmarking and detecting model bias which led to <a href="https://arxiv.org/abs/2503.16826" style="color: inherit;">Outstanding Paper Award Paper</a> at Proceedings of the 3rd Workshop on Cross-Cultural Considerations in NLP (C3NLP) at NAACL2025.
+Previously, I worked as an Undergraduate Researcher at <a href="https://uilab.kr/" style="color: inherit;">U&I Lab</a> advised by Professor [Alice Oh](https://aliceoh9.github.io/), focusing on benchmarking and detecting model bias which led to <a href="https://arxiv.org/abs/2503.16826" style="color: inherit;">Outstanding Paper Award</a> at Proceedings of the 3rd Workshop on Cross-Cultural Considerations in NLP (C3NLP) at NAACL 2025.
 
-I also had industry experince building generative workflows at Google Startup Campus at Smoretalk Co.,Ltd , and building agentic systems at Big Wave AI Co.,Ltd.
+I also have industry experience building generative workflows at Google Startup Campus at SmoreTalk Co., Ltd., and building agentic systems at Big Wave AI Co., Ltd.
 
-Outside of research, I enjoy bouldering and solving competitive math olympiad problems.
+Outside of research, I enjoy bouldering, experimenting with generative AI and occasionally solving math olympiad problems.
